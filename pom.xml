@@ -50,11 +50,7 @@
         <htmlformentryVersion>5.1.0</htmlformentryVersion>
         <htmlformentryuiVersion>1.9.0</htmlformentryuiVersion>
         <coreappsVersion>1.23.0</coreappsVersion>
-<<<<<<< HEAD
         <kenyacoreVersion>3.0.1</kenyacoreVersion>
-=======
-        <kenyacoreVersion>3.0.0</kenyacoreVersion>
->>>>>>> 7b008ec (Add support for platform 2.6.x)
         <kenyauiVersion>3.0.0</kenyauiVersion>
         <webservices.restVersion>2.38.0</webservices.restVersion>
         <jacksonVersion>2.10.1</jacksonVersion>
